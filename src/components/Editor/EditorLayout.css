@@ -1,0 +1,117 @@
+.editor-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #1e1e1e;
+  color: #cccccc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Top toolbar */
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.4rem 0.75rem;
+  background: #333333;
+  border-bottom: 1px solid #444;
+}
+
+.toolbar-title {
+  flex: 1;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #569cd6;
+}
+
+/* Main split: sidebar + editor */
+.editor-main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.editor-sidebar {
+  width: 25%;
+  min-width: 180px;
+  max-width: 350px;
+  border-right: 1px solid #333;
+  overflow: hidden;
+}
+
+.editor-center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Tab bar */
+.editor-tabs {
+  display: flex;
+  background: #252526;
+  border-bottom: 1px solid #333;
+  overflow-x: auto;
+}
+
+.editor-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.82rem;
+  cursor: pointer;
+  border-right: 1px solid #333;
+  white-space: nowrap;
+  color: #888;
+  background: #2d2d2d;
+  transition: background 0.15s;
+}
+
+.editor-tab:hover {
+  background: #37373d;
+}
+
+.editor-tab.active {
+  background: #1e1e1e;
+  color: #ffffff;
+}
+
+.tab-dirty {
+  color: #e8e8e8;
+  margin-right: 0.2rem;
+}
+
+.tab-close {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 0.15rem;
+  line-height: 1;
+}
+
+.tab-close:hover {
+  color: #ffffff;
+}
+
+.lsp-status {
+  font-size: 0.75rem;
+  color: #888;
+  padding: 0 0.5rem;
+}
+
+.editor-monaco {
+  flex: 1;
+  overflow: hidden;
+}
+
+.monaco-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #666;
+  font-size: 0.95rem;
+}

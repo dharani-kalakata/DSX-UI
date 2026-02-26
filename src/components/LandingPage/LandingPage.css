@@ -1,0 +1,62 @@
+.landing-page {
+  min-height: 100vh;
+  background: #1e1e1e;
+  color: #cccccc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.landing-header {
+  text-align: center;
+  padding: 3rem 1rem 1rem;
+}
+
+.landing-logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #569cd6;
+  margin: 0;
+}
+
+.landing-subtitle {
+  font-size: 0.95rem;
+  color: #888;
+  margin: 0.25rem 0 0;
+}
+
+/* Tabs */
+.landing-tabs {
+  display: flex;
+  gap: 0;
+  margin-top: 2rem;
+  border-bottom: 1px solid #333;
+}
+
+.landing-tab {
+  padding: 0.6rem 1.8rem;
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.landing-tab:hover {
+  color: #ccc;
+}
+
+.landing-tab.active {
+  color: #ffffff;
+  border-bottom-color: #569cd6;
+}
+
+/* Content area */
+.landing-content {
+  width: 100%;
+  max-width: 720px;
+  padding: 2rem 1rem;
+}

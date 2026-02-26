@@ -1,0 +1,90 @@
+.file-tree {
+  height: 100%;
+  overflow-y: auto;
+  background: #252526;
+  color: #cccccc;
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+.file-tree-header {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #888;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #333;
+}
+
+.file-tree-empty {
+  padding: 1rem;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.file-tree-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.file-tree-item {
+  list-style: none;
+}
+
+/* Row label (shared by files and dirs) */
+.file-tree-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.file-tree-label:hover {
+  background: #2a2d2e;
+}
+
+.file-tree-label.file-node:hover {
+  background: #37373d;
+}
+
+/* Arrow: always reserves space so file names align with dir names */
+.tree-arrow {
+  width: 12px;
+  flex-shrink: 0;
+  font-size: 0.68rem;
+  color: #aaa;
+  text-align: center;
+  display: inline-block;
+}
+
+/* Folder emoji */
+.icon-folder {
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+/* Colored file type badge (e.g. "PY", "JS") */
+.file-badge {
+  font-size: 0.58rem;
+  font-weight: 700;
+  font-family: 'Consolas', 'Courier New', monospace;
+  padding: 1px 3px;
+  border-radius: 2px;
+  border: 1px solid;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+  min-width: 24px;
+  text-align: center;
+}
+
+.file-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+

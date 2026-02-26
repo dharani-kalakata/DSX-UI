@@ -1,0 +1,19 @@
+/* Global reset and base styles for DSX */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #1e1e1e;
+  color: #cccccc;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
